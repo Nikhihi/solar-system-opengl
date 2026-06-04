@@ -1,0 +1,26 @@
+# 构建产物
+build/
+build-obj/
+build-cmd/
+build2/
+*.exe
+*.o
+*.obj
+
+# IDE
+.vs/
+.vscode/
+*.swp
+*.swo
+.idea/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
